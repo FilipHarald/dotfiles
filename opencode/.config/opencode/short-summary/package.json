@@ -1,0 +1,7 @@
+{
+  "name": "local-short-summary",
+  "private": true,
+  "type": "module",
+  "exports": { "./tui": "./tui.tsx" },
+  "dependencies": { "@dqbd/tiktoken": "1.0.22" }
+}

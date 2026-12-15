@@ -6,7 +6,8 @@
   },
   "plugins": [
     "-opencode.notifications",
-    "./herdr-tui-session.js"
+    "./herdr-tui-session.js",
+    "./short-summary"
   ],
   "attention": {
     "notifications": false,
